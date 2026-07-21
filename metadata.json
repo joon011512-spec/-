@@ -1,0 +1,6 @@
+{
+  "name": "안전관리자 정준 포트폴리오",
+  "description": "성장하는 안전관리자 정준의 포트폴리오 웹사이트입니다. 배움과 경험을 통해 신뢰할 수 있는 안전관리자로 성장하는 과정을 담았습니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
